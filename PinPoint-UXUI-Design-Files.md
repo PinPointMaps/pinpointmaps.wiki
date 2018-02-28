@@ -8,7 +8,7 @@ This includes:
 
 - PinPoint branding
 
-- PinPoint User Journey 
+- PinPoint User Journey screens
 
 - All sketch files ready for implementation
 
