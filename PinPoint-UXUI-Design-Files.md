@@ -1,4 +1,4 @@
-All the files needed for the PinPoint project can be found in a private Dropbox folder.
+All the files needed for the PinPoint project can be found in a private DROPBOX folder.
 
 Please gain access please contact Leo & Jim at contact@pinpointmaps.org
 
