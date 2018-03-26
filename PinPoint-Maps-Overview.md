@@ -8,7 +8,7 @@ We want to empower people to have cleaner and greener communities using our simp
 
 Anyone with a smartphone will be able to contribute to and create a map to crowd-source data in seconds.
 
-We have a DROPBOX folder containing the full designs, files and overview. Get in touch at contact@pinpointmaps.org to gain access.
+We have a DROPBOX folder containing the full designs, files and overview ready for you to see. Get in touch at contact@pinpointmaps.org to gain access.
 
 ### How Do We Monetize Pinpoint?
 While we would love to see Pinpoint turn into a profitable business, we are an "environment first" group and are focusing environmental impact at the outset. We are actively looking for investors to back the project and we have a few strategies that we believe can make Pinpoint profitable. Alas, like most web start-ups, we need to build up usage before monetization becomes possible. Our MVP will get us there ten times faster!
